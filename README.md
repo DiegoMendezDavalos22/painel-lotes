@@ -6,6 +6,8 @@ Conferência de remessas em uma interface React. Importe um arquivo CSV, veja qu
 
 ## Experimente
 
+[Abrir demonstração](https://diegomendezdavalos22.github.io/painel-lotes/)
+
 1. Baixe o CSV de exemplo pelo botão do painel.
 2. Importe o arquivo. O exemplo tem seis registros, com uma referência duplicada e uma quantidade inválida.
 3. Ative **Só divergências** e navegue pelo histórico de lotes.
